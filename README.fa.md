@@ -18,7 +18,7 @@
 
 ## مهارت‌های فنی
 
-- **زبان‌های برنامه‌نویسی:** Python،‏ PHP،‏ C،‏ C++،‏ Lua،‏ HTML/CSS
+- **زبان‌های برنامه‌نویسی:** Python،‏ PHP،‏ C،‏ C++‎،‏ Lua،‏ HTML/CSS
 - **توسعه وب:** WordPress (قالب و افزونه سفارشی)،‏ WooCommerce،‏ Elementor،‏ Node.js،‏ Bootstrap،‏ کار با API،‏ طراحی واکنش‌گرا،‏ SEO
 - **مهندسی هوش مصنوعی:** RAG،‏ Model Context Protocol (MCP)،‏ ایجنت‌های هوشمند،‏ توسعه چت‌بات،‏ مهندسی پرامپت،‏ یادگیری ماشین
 - **ابزارهای هوش مصنوعی و اتوماسیون:** Claude Code (Skills،‏ Subagents)،‏ Claude Cowork،‏ OpenAI Codex،‏ Cursor،‏ ChatGPT،‏ Gemini،‏ n8n،‏ ربات دیسکورد
