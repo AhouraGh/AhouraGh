@@ -6,7 +6,7 @@ Tehran, Iran
 
 [Website](https://ahouraghaznavi.ir) · [LinkedIn](https://www.linkedin.com/in/ahoura-ghaznavi/) · [Email](mailto:ahoora.ghaznavi@gmail.com)
 
-**Resume (PDF):** [English](Ahoura_Ghaznavi_CV_EN.pdf) · [فارسی](Ahoura_Ghaznavi_CV_FA.pdf) | [نسخه فارسی این صفحه](README.fa.md)
+[نسخه فارسی](README.fa.md)
 
 ## Profile
 
